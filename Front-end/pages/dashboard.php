@@ -42,7 +42,7 @@
                 <span class="card-title-2">Progresso para o Ouro</span> 
                 <br> 
 
-                 <progress id="progresso" value="70" max="100">70%</progress>
+                 <progress id="progresso" value="50" max="100">50%</progress>
                  <br>
                 <span  class="card-title-3">1.750 pontos para alcançar o Ouro</span>
                 </div>

@@ -1,0 +1,78 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.inicio{
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       flex-direction: column;
+       margin-top: 100px;
+       gap: 15px;
+
+}
+section .icon{
+    color: #fff;
+    background-color:  #cc0010;
+    padding: 20px;
+    width: 80px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto auto;
+    
+}
+.descricao{
+    background-color:  #cc0010;
+    width: 60%;
+    padding: 20px;
+    border-radius: 12px;
+
+}
+.inicio h5{
+    color:   #cc0010;
+}
+.inicio span{
+    color:#666666;
+}
+.descricao{
+    display: flex;
+    justify-content: space-between;
+}
+.descricao span{
+    color: #f7d5d5;
+}
+.descricao h1{
+    color: #fff;
+}
+.nivel .one{
+    width: 258px;
+    height: 200px;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    background-color: #cc0010;
+}
+.nivel .two{
+    width: 258px;
+    height: 140px;
+    margin-top: 60px;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    background-color: #cc0010;
+}
+.nivel .three{
+     margin-top: 100px;
+    width: 258px;
+    height: 100px;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    background-color: #cc0010;
+}
+.nivel{
+    display: flex;
+    gap: 20px;
+    margin-top:100px ;
+}

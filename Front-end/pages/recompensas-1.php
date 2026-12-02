@@ -29,24 +29,24 @@
             <div class="descricao">
             <span>Nike</span>
             <h1>20% off</h1>
-            <span>Valid throughout the store</span>
+            <span>Válido em toda a loja</span>
             </div>
              <div class="buttom">
         
-                <button>redeem reward</button>
+                <button>resgatar recompensa</button>
             </div>
         </div>
 
         <div class="card">
           <img src="../assets/image/reward-mcdonalds.jpg" alt="">
             <div class="descricao">
-            <span>Nike</span>
-            <h1>20% off</h1>
-            <span>Valid throughout the store</span>
+            <span>McDonald's</span>
+            <h1>Big Mac grátis</h1>
+            <span>Resgatar seu Big Mac</span>
             </div>
              <div class="buttom">
                 
-                <button>redeem reward</button>
+                <button>resgatar recompensa</button>
             </div>
         </div>
 
@@ -54,14 +54,14 @@
           <img src="../assets/image/reward-zara.jpg" alt="">
             <div class="descricao">
         
-                <span>Nike</span>
-            <h1>20% off</h1>
-            <span>Valid throughout the store</span>
+                <span>Zara</span>
+            <h1>15% off</h1>
+            <span>Em todas as lojas</span>
             
             </div>
             <div class="buttom">
                 
-                <button>redeem reward</button>
+                <button>resgatar recompensa</button>
             </div>
         </div>
 
@@ -73,24 +73,24 @@
             <div class="descricao">
             <span>Nike</span>
             <h1>20% off</h1>
-            <span>Valid throughout the store</span>
+            <span>Válido em toda a loja</span>
             </div>
              <div class="buttom">
         
-                <button>redeem reward</button>
+                <button>resgatar recompensa</button>
             </div>
         </div>
 
         <div class="card">
           <img src="../assets/image/reward-cinemark.jpg" alt="">
             <div class="descricao">
-            <span>Nike</span>
-            <h1>20% off</h1>
-            <span>Valid throughout the store</span>
+            <span>Cinemark</span>
+            <h1>Free movie ticket</h1>
+            <span>Válido em toda a loja</span>
             </div>
              <div class="buttom">
                 
-                <button>redeem reward</button>
+                <button>resgatar recompensa</button>
             </div>
         </div>
 
@@ -98,14 +98,14 @@
           <img src="../assets/image/reward-adidas.jpg" alt="">
             <div class="descricao">
         
-                <span>Nike</span>
+                <span>Adidas</span>
             <h1>20% off</h1>
-            <span>Valid throughout the store</span>
+            <span>Válido em toda a loja</span>
             
             </div>
             <div class="buttom">
                 
-                <button>redeem reward</button>
+                <button>resgatar recompensa</button>
             </div>
         </div>
 

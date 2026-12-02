@@ -14,8 +14,8 @@
         <div class="button-nav nav-links">
             <a href="../pages/dashboard.php">Painel de control</a>
             <a href="../pages/doar.php">Doar</a>
-            <a href="../pages/recompensas.php">Recompensas</a>
-            <a href="../pages/lideres.php">Quadro de lideres</a>
+            <a href="../pages/recompensas-1.php">Recompensas</a>
+            <a href="../pages/lideres-1.php">Quadro de lideres</a>
             <button class="link-perfil">G</button>
             <button class="link-logout">↪</button>
         </div>

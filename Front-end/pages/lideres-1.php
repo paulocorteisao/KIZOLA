@@ -12,7 +12,7 @@
             <span><strong class="name">Kizola</strong><br><small>DOAR · TRANSFORMAR</small></span>
         </div>
         <div class="button-nav nav-links">
-            <a href="../pages/dashboard-1.php">Painel de control</a>
+            <a href="../pages/dashboard.php">Painel de control</a>
             <a href="../pages/doar.php">Doar</a>
             <a href="../pages/recompensas-1.php">Recompensas</a>
             <a href="../pages/lideres-1.php">Quadro de lideres</a>

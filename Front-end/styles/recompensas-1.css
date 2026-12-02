@@ -3,6 +3,59 @@
     padding: 0px;
     box-sizing: border-box;
 }
+nav{
+    width: 100%;
+    height: 65px;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+nav .logo{
+    margin-left: 60px;
+}
+nav .logo .name{
+    font-size: 22px;
+}
+nav .logo small{
+    font-size: 10px;
+    color: #cc0010;
+}
+nav .button-nav{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-right: 60px;
+}
+nav .button-nav a{
+    color: #666666;
+    font-size: 14px;
+    text-decoration: none;
+}
+nav .button-nav a:hover{
+    background-color: #e7dede;
+    padding: 3px;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+nav .link-perfil{
+    width: 34px;
+    height: 34px;
+    margin-left: 20px;
+    border: none;
+    border-radius: 50%;
+    background-color: #cc0010;
+    color: #fff;
+    cursor: pointer;
+}
+nav .link-logout{
+    margin-left: 15px;
+    border: none;
+    background-color: #fff;
+    font-size: 19px;
+    cursor: pointer;
+}
 .card{
     width: 370px;
     height: 360px;

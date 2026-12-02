@@ -4,9 +4,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-         <link rel="stylesheet" href="../styles/lideres-1.css">
+    <link rel="stylesheet" href="../styles/lideres-1.css">
 </head>
 <body>
+    <nav>
+        <div class="logo">
+            <span><strong class="name">Kizola</strong><br><small>DOAR · TRANSFORMAR</small></span>
+        </div>
+        <div class="button-nav nav-links">
+            <a href="../pages/dashboard.php">Painel de control</a>
+            <a href="../pages/doar.php">Doar</a>
+            <a href="../pages/recompensas.php">Recompensas</a>
+            <a href="../pages/lideres.php">Quadro de lideres</a>
+            <button class="link-perfil">G</button>
+            <button class="link-logout">↪</button>
+        </div>
+    </nav>
     <section class="inicio">
         <div class="icon"><span>♜</span></div>
 
@@ -18,7 +31,7 @@
 </div>
 
 <div class="nivel">
-    <div class="one">2</div>
+    <div class="one">2colo</div>
     <div class="two"></div>
     <div class="three"></div>
 </div>

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../styles/index.css">
     <link rel="stylesheet" href="../styles/dashboard.css">
-       j
+       
     <title>Document</title>
 </head>
 <body>
@@ -17,12 +17,12 @@
     </div> 
 
     <div class="button-nav" class="nav-links">
-       <a href="../pages/dashboard.php">Painel de control</a>
-       <a href="../pages/doar.php">Doar</a>
-       <a href="../pages/recompensas.php">Recompensas</a>
-       <a href="../pages/lideres.php">Quadro de lideres</a>
-       <button class="link-perfil">G</button>
-       <button href="" class="link-logout"> ↪</button>
+       <a href="../pages/dashboard.php" class="a">Painel de control</a>
+       <a href="../pages/doar.php" class="a">Doar</a>
+       <a href="../pages/recompensas.php" class="a">Recompensas</a>
+       <a href="../pages/lideres.php" class="a">Quadro de lideres</a>
+       <button class="link-perfil" class="a">G</button>
+       <button href="" class="link-logout" class="a"> ↪</button>
        
     </div>
     </nav>

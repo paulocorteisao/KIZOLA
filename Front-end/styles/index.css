@@ -12,6 +12,7 @@ nav .nav-links a{
   min-width: 320px;
    min-height: 100vh;
   background-color: #cc0010;
+  
  }
 
 button { cursor: pointer; }

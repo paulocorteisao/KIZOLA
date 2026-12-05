@@ -13,7 +13,7 @@ $conexao = new mysqli($dbHost,$dbUsername,$dbPassword,$dbName );
 //}
 //else{
 
-    //echo "Conecao efectuada";
+    //echo "Conexao efectuada";
 //}
 
 

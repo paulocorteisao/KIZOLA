@@ -15,6 +15,10 @@
             box-sizing: border-box;
             font-family: Arial, sans-serif;
         }
+        a{
+            text-decoration: none;
+            color: white;
+        }
 
         body {
             background-color: #f8f8f8;
@@ -417,7 +421,7 @@
                     <!-- Confirmar -->
 
                     <button type="submit" class="confirmar">
-                        Confirmar agendamento
+                       <a href="../pages/coleta.php"> Confirmar agendamento</a>
                     </button>
 
                 </form>

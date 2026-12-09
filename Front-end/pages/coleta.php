@@ -5,6 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Coleta agendada</title>
   <style>
+     a{
+            text-decoration: none;
+            color: white;
+        }
     body {
       margin: 0;
       padding: 80px 20px;
@@ -132,7 +136,7 @@
       <p class="pequeno">Os pontos são atribuídos após a confirmação.</p>
     </div>
 
-    <button class="botao vermelho">Voltar ao painel</button>
+    <button class="botao vermelho"><a href="../pages/dashboard.php">Voltar ao painel</a></button>
   <a href="../pages/coleta.php"><button class="botao branco">Agendar outra doação</button></a>
   </div>
 

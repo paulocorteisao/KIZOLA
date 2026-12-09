@@ -5,10 +5,48 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="../styles/recompensas-1.css">
+    
 
 </head>
 <body>
-   
+   <nav>
+
+        <div class="logo">
+
+            <span>
+                <strong class="name">Kizola</strong>
+                <br>
+                <small>DOAR · TRANSFORMAR</small>
+            </span>
+
+        </div>
+
+        <div class="button-nav nav-links">
+
+            <a href="../pages/dashboard.php" class="a">
+                Painel de controlo
+            </a>
+
+            <a href="../pages/doar.php" class="a">
+                Doar
+            </a>
+
+            <a href="../pages/recompensas.php" class="a">
+                Recompensas
+            </a>
+
+            <a href="../pages/lideres.php" class="a">
+                Quadro de líderes
+            </a>
+
+            <button class="link-perfil">G</button>
+
+            <button class="link-logout">↪</button>
+
+        </div>
+
+    </nav>
+
 
     <section class="cards">
 

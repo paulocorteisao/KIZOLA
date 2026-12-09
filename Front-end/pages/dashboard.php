@@ -17,6 +17,10 @@
             box-sizing: border-box;
             font-family: Arial, sans-serif;
         }
+        a{
+            text-decoration: none;
+            color: white;
+        }
 
         body {
             background: #f8f8f8;
@@ -313,7 +317,7 @@
                 Quadro de líderes
             </a>
 
-            <button class="link-perfil">G</button>
+            <button class="link-perfil"><a href="../pages/perfil.php">G</a></button>
 
             <button class="link-logout">↪</button>
 

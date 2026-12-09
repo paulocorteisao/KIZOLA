@@ -133,7 +133,7 @@
     </div>
 
     <button class="botao vermelho">Voltar ao painel</button>
-    <button class="botao branco">Agendar outra doação</button>
+  <a href="../pages/coleta.php"><button class="botao branco">Agendar outra doação</button></a>
   </div>
 
 </body>

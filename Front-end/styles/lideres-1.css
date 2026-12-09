@@ -10,7 +10,6 @@ nav .button-nav.nav-links{
     gap: 8px;
 }
 nav .nav-links a{
-    color: #cc0010;
     text-decoration: none;
 }
 nav .nav-links a[aria-current="page"]{
@@ -26,7 +25,7 @@ nav .link-perfil{
     cursor: pointer;
 }
 nav .link-logout{
-    color: #cc0010;
+    color: #666666;
     font-size: 19px;
     text-decoration: none;
 }

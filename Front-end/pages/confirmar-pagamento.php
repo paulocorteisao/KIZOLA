@@ -17,7 +17,7 @@
   
     </div> 
 
-    <div class="button-nav" class="nav-links">
+    <div class="button-nav nav-links">
         <a href="../pages/dashboard.php">Painel de control</a>
        <a href="../pages/doar.php">Doar</a>
        <a href="../pages/recompensas.php">Recompensas</a>

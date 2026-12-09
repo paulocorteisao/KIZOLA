@@ -451,7 +451,7 @@
 
                 <p>Agenda a recolha de bens materiais.</p>
 
-                <a href="#">Agendar →</a>
+                <a href="../pages/doar-fisica.php">Agendar →</a>
 
             </div>
 

@@ -4,6 +4,33 @@
     box-sizing: border-box;
 }
 
+nav .button-nav.nav-links{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+nav .nav-links a{
+    color: #cc0010;
+    text-decoration: none;
+}
+nav .nav-links a[aria-current="page"]{
+    font-weight: 700;
+}
+nav .link-perfil{
+    width: 34px;
+    height: 34px;
+    border: 0;
+    border-radius: 50%;
+    background-color: #cc0010;
+    color: #fff;
+    cursor: pointer;
+}
+nav .link-logout{
+    color: #cc0010;
+    font-size: 19px;
+    text-decoration: none;
+}
+
 .inicio{
        display: flex;
        justify-content: center;

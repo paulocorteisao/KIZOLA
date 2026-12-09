@@ -1,0 +1,453 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kizola - Dashboard</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f8f8f8;
+            color: #222;
+        }
+
+        .container {
+            width: 80%;
+            margin: 45px auto;
+        }
+
+        /* Cabeçalho */
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+
+        .header small {
+            color: #c90019;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            margin: 12px 0 8px;
+        }
+
+        .header p {
+            color: #888;
+            font-size: 14px;
+        }
+
+        .level {
+            color: #a46b24;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        /* Pontuação */
+
+        .points-area {
+            display: grid;
+            grid-template-columns: 2fr 1.1fr;
+            gap: 17px;
+            margin-bottom: 33px;
+        }
+
+        .points-card {
+            background: #e60012;
+            color: white;
+            padding: 27px 25px;
+            border-radius: 13px;
+        }
+
+        .points-card p {
+            font-size: 13px;
+        }
+
+        .points-card h2 {
+            font-size: 50px;
+            margin: 8px 0;
+        }
+
+        .progress-info {
+            display: flex;
+            justify-content: space-between;
+            font-size: 11px;
+            margin: 10px 0 20px;
+        }
+
+        .progress {
+            width: 100%;
+            height: 6px;
+            background: #f16a74;
+            border-radius: 10px;
+            margin-bottom: 22px;
+        }
+
+        .progress-bar {
+            width: 62%;
+            height: 6px;
+            background: white;
+            border-radius: 10px;
+        }
+
+        /* Estatísticas */
+
+        .statistics {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .stat-card {
+            background: white;
+            border: 1px solid #e5e5e5;
+            border-radius: 12px;
+            padding: 14px;
+            display: flex;
+            align-items: center;
+            gap: 13px;
+        }
+
+        .stat-icon {
+            background: #fff0f1;
+            color: #d90019;
+            width: 37px;
+            height: 37px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 19px;
+        }
+
+        .stat-card small {
+            color: #888;
+            font-size: 11px;
+        }
+
+        .stat-card h3 {
+            font-size: 16px;
+            margin-top: 3px;
+        }
+
+        /* Ações rápidas */
+
+        .section-title {
+            font-size: 20px;
+            margin-bottom: 14px;
+        }
+
+        .actions {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
+            margin-bottom: 35px;
+        }
+
+        .action-card {
+            background: white;
+            border: 1px solid #e5e5e5;
+            border-radius: 12px;
+            padding: 18px;
+            min-height: 180px;
+        }
+
+        .action-icon {
+            width: 40px;
+            height: 40px;
+            background: #fff0f1;
+            color: #d90019;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            font-size: 21px;
+            margin-bottom: 14px;
+        }
+
+        .action-card h3 {
+            font-size: 15px;
+            margin-bottom: 7px;
+        }
+
+        .action-card p {
+            color: #888;
+            font-size: 12px;
+            margin-bottom: 35px;
+        }
+
+        .action-card a {
+            color: #c90019;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .action-card a:hover {
+            color: #8e0011;
+        }
+
+        /* Doações recentes */
+
+        .recent-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .recent-header a {
+            color: #c90019;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .recent-card {
+            background: white;
+            border: 1px solid #e5e5e5;
+            border-radius: 12px;
+            padding: 20px;
+        }
+
+        .donation {
+            display: flex;
+            justify-content: space-between;
+            padding: 15px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .donation:last-child {
+            border-bottom: none;
+        }
+
+        .donation p {
+            font-size: 13px;
+        }
+
+        .donation small {
+            color: #888;
+        }
+
+        .donation strong {
+            color: #c90019;
+            font-size: 13px;
+        }
+
+        /* Responsividade */
+
+        @media (max-width: 768px) {
+
+            .container {
+                width: 92%;
+                margin: 25px auto;
+            }
+
+            .points-area {
+                grid-template-columns: 1fr;
+            }
+
+            .actions {
+                grid-template-columns: 1fr;
+            }
+
+            .header h1 {
+                font-size: 23px;
+            }
+
+            .points-card h2 {
+                font-size: 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Cabeçalho -->
+        <div class="header">
+
+            <div>
+                <small>YOUR KIZOLA ACCOUNT</small>
+                <h1>Hello, João</h1>
+                <p>It's great to have you here.</p>
+            </div>
+
+            <div class="level">
+                Gold level
+            </div>
+
+        </div>
+
+
+        <!-- Pontos e estatísticas -->
+        <div class="points-area">
+
+            <div class="points-card">
+
+                <p>Your Kizola points</p>
+
+                <h2>3,100</h2>
+
+                <div class="progress-info">
+                    <span>Progress to Diamond</span>
+                    <span>3,100 / 5,000 pts</span>
+                </div>
+
+                <div class="progress">
+                    <div class="progress-bar"></div>
+                </div>
+
+                <p>1,900 points to reach Diamond</p>
+
+            </div>
+
+
+            <div class="statistics">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">+</div>
+
+                    <div>
+                        <small>Total donations</small>
+                        <h3>5</h3>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">↗</div>
+
+                    <div>
+                        <small>Points earned</small>
+                        <h3>3,100</h3>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">♜</div>
+
+                    <div>
+                        <small>Current level</small>
+                        <h3>Gold</h3>
+                    </div>
+
+                    <span style="margin-left:auto;">→</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Ações rápidas -->
+        <h2 class="section-title">Quick actions</h2>
+
+        <div class="actions">
+
+            <div class="action-card">
+
+                <div class="action-icon">$</div>
+
+                <h3>Donate money</h3>
+
+                <p>Give financially and earn points.</p>
+
+                <a href="#">Donate now →</a>
+
+            </div>
+
+
+            <div class="action-card">
+
+                <div class="action-icon">▤</div>
+
+                <h3>Schedule a pickup</h3>
+
+                <p>Arrange a collection of physical goods.</p>
+
+                <a href="#">Schedule →</a>
+
+            </div>
+
+
+            <div class="action-card">
+
+                <div class="action-icon">🎁</div>
+
+                <h3>Claim rewards</h3>
+
+                <p>Exchange points for partner offers.</p>
+
+                <a href="#">Browse rewards →</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Doações recentes -->
+        <div class="recent-header">
+
+            <h2 class="section-title">Recent donations</h2>
+
+            <a href="#">View all →</a>
+
+        </div>
+
+        <div class="recent-card">
+
+            <div class="donation">
+                <div>
+                    <p>Donation to community</p>
+                    <small>05 December 2026</small>
+                </div>
+
+                <strong>+500 pts</strong>
+            </div>
+
+            <div class="donation">
+                <div>
+                    <p>Clothing donation</p>
+                    <small>02 December 2026</small>
+                </div>
+
+                <strong>+300 pts</strong>
+            </div>
+
+            <div class="donation">
+                <div>
+                    <p>Food donation</p>
+                    <small>28 November 2026</small>
+                </div>
+
+                <strong>+700 pts</strong>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -13,12 +13,12 @@
             <span><strong class="name">Kizola</strong> <br> <small>DOAR · TRANSFORMAR</small></span>
         </div>
         <div class="button-nav nav-links">
-            <a href="../pages/dashboard.php">Painel de control</a>
-            <a href="../pages/doar.php">Doar</a>
-            <a href="../pages/recompensas.php">Recompensas</a>
-            <a href="../pages/lideres.php">Quadro de lideres</a>
-            <button class="link-perfil">G</button>
-            <button href="" class="link-logout"> ↪</button>
+            <a href="./dashboard.php">Painel de controle</a>
+            <a href="./doar.php">Doar</a>
+            <a href="./recompensas.php">Recompensas</a>
+            <a href="./lideres.php" aria-current="page">Quadro de líderes</a>
+            <button type="button" class="link-perfil" aria-label="Perfil">G</button>
+            <a href="./login.php" class="link-logout" aria-label="Sair" title="Sair">↪</a>
         </div>
     </nav>
     <section class="inicio">

@@ -100,8 +100,6 @@
     justify-content: flex-start;
     margin-bottom: 12px;
 }
-.back :hover{
-color: #cc0010;
-background-color: transparent;
-
+.back a:hover{
+    color: var(--muted);
 }

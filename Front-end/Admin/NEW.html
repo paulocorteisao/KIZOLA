@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recompensas</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 30px 20px;
+      background-color: #f8f8f8;
+      font-family: Arial, sans-serif;
+    }
+
+
+    /* fundo escuro por cima de tudo */
+    .fundo {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.5);
+    }
+
+    /* janela no centro */
+    .janela {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 340px;
+      background-color: white;
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    }
+
+    .fechar {
+      position: absolute;
+      top: 18px;
+      right: 20px;
+      color: #666;
+      font-size: 14px;
+    }
+
+    .icone {
+      width: 40px;
+      height: 40px;
+      background-color: #fde8e8;
+      border-radius: 10px;
+      text-align: center;
+      line-height: 40px;
+      font-size: 20px;
+      margin-bottom: 20px;
+    }
+
+    .janela h2 {
+      margin: 0 0 10px;
+      font-size: 20px;
+      color: #222;
+    }
+
+    .janela p {
+      margin: 0 0 18px;
+      font-size: 13px;
+      color: #777;
+    }
+
+    .botoes {
+      text-align: right;
+    }
+
+    .botoes button {
+      padding: 11px 18px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .cancelar {
+      background-color: white;
+      color: #333;
+      border: 1px solid #ccc;
+    }
+
+    .confirmar {
+      background-color: #e30613;
+      color: white;
+      border: none;
+      margin-left: 6px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Janela de confirmação -->
+  <div class="fundo"></div>
+
+  <div class="janela">
+    <span class="fechar">✕</span>
+    <div class="icone">🎁</div>
+    <h2>Resgatar 15% de desconto?</h2>
+    <p>Zara · Isso custará 400 pontos.</p>
+    <div class="botoes">
+      <button class="cancelar">Cancelar</button>
+      <button class="confirmar">Confirmar resgate</button>
+    </div>
+  </div>
+
+</body>
+</html>

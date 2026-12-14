@@ -6,6 +6,7 @@
     <link rel="stylesheet" href="../styles/login.css">
     <link rel="stylesheet" href="../styles/index.css">
     <title>Login</title>
+    <link rel="stylesheet" href="../styles/global.css">
 </head>
 <body>
      <nav>

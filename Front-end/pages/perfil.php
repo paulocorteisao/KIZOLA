@@ -9,7 +9,7 @@
       margin: 0;
       padding: 40px 20px;
       background-color: #f8f8f8;
-      font-family: Arial, sans-serif;
+      font-family: "Inter", system-ui, sans-serif;
     }
 
     .pagina {
@@ -200,7 +200,7 @@
     }
       body {
       margin: 0;
-      font-family: Arial, sans-serif;
+      font-family: "Inter", system-ui, sans-serif;
       background-color: white;
     }
 
@@ -247,7 +247,7 @@
     .links a {
       margin-left: 34px;
       font-size: 14px;
-      color: #c00000;
+      color: var(--muted);
       text-decoration: none;
     }
 
@@ -323,6 +323,7 @@
   
 
   </style>
+    <link rel="stylesheet" href="../styles/global.css">
 </head>
 <body>
     <div class="menu">

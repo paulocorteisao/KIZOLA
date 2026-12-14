@@ -13,11 +13,11 @@
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            font-family: Arial, sans-serif;
+            font-family: "Inter", system-ui, sans-serif;
         }
         a{
             text-decoration: none;
-            color: white;
+            color: var(--muted);
         }
 
         body {
@@ -43,13 +43,13 @@
         }
 
         .voltar a {
-            color: #666;
+            color: var(--muted);
             text-decoration: none;
             font-size: 14px;
         }
 
         .voltar a:hover {
-            color: #cc0010;
+            color: var(--muted);
         }
 
         /* Cartão principal */
@@ -262,6 +262,7 @@
 
     </style>
 
+    <link rel="stylesheet" href="../styles/global.css">
 </head>
 
 <body>
@@ -300,7 +301,7 @@
 
             <div class="formulario">
 
-                <form action="#" method="POST">
+                <form action="../pages/coleta.php" method="POST">
 
                     <!-- Data e horário -->
 
@@ -421,7 +422,7 @@
                     <!-- Confirmar -->
 
                     <button type="submit" class="confirmar">
-                       <a href="../pages/coleta.php"> Confirmar agendamento</a>
+                       Confirmar agendamento
                     </button>
 
                 </form>

@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="../styles/dashboard.css">
     <link rel="stylesheet" href="../styles/confirmar-pagamento.css">
 
+    <link rel="stylesheet" href="../styles/global.css">
 </head>
 <body>
     <nav>

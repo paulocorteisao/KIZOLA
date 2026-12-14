@@ -1,6 +1,6 @@
 * { 
   box-sizing: border-box; 
-  font-family: 'DM Sans', Arial, sans-serif;
+  font-family: "Inter", system-ui, sans-serif;
   margin-top: 0;
   padding: 0;
 }
@@ -116,7 +116,7 @@ form .button-entrar{
 .sl-login{
     font-size: 10px;
     cursor: pointer;
-    color: #cc0010;
+    color: var(--muted);
 }
 .label-new{
     display: flex;

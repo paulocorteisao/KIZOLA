@@ -15,11 +15,11 @@
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            font-family: Arial, sans-serif;
+            font-family: "Inter", system-ui, sans-serif;
         }
         a{
             text-decoration: none;
-            color: white;
+            color: var(--muted);
         }
 
         body {
@@ -197,14 +197,14 @@
         }
 
         .action-card a {
-            color: #c90019;
+            color: var(--muted);
             text-decoration: none;
             font-size: 12px;
             font-weight: bold;
         }
 
         .action-card a:hover {
-            color: #8e0011;
+            color: var(--muted);
         }
 
         /* Doações recentes */
@@ -217,7 +217,7 @@
         }
 
         .recent-header a {
-            color: #c90019;
+            color: var(--muted);
             text-decoration: none;
             font-size: 12px;
             font-weight: bold;
@@ -281,6 +281,7 @@
         }
     </style>
 
+    <link rel="stylesheet" href="../styles/global.css">
 </head>
 
 <body>
@@ -317,7 +318,7 @@
                 Quadro de líderes
             </a>
 
-            <button class="link-perfil"><a href="../pages/perfil.php">G</a></button>
+            <a class="link-perfil" href="../pages/perfil.php">G</a>
 
             <button class="link-logout">↪</button>
 

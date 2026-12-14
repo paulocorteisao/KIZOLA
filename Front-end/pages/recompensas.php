@@ -8,7 +8,7 @@
     <style>
     body {
       margin: 0;
-      font-family: Arial, sans-serif;
+      font-family: "Inter", system-ui, sans-serif;
       background-color: white;
     }
 
@@ -55,7 +55,7 @@
     .links a {
       margin-left: 34px;
       font-size: 14px;
-      color: #c00000;
+      color: var(--muted);
       text-decoration: none;
     }
 
@@ -148,6 +148,7 @@
   </div>
 
 
+    <link rel="stylesheet" href="../styles/global.css">
 </head>
 <body>
   

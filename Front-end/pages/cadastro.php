@@ -9,6 +9,7 @@
 
 
     <title>Cadastro</title>
+    <link rel="stylesheet" href="../styles/global.css">
 </head>
 <body>
      <nav>
@@ -46,7 +47,7 @@
 <h1>Crie sua conta gratuita</h1>
 
 <strong class="s-login">
-    Já tem uma conta? <small class="sl-login">Iniciar sessão.</small>
+    Já tem uma conta? <a href="./login.php"><small class="sl-login">Iniciar sessão.</small></a>
 </strong>
 
 <form action="../../Back-end/config/processar_cadastro.php" method="POST">

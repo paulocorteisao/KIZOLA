@@ -7,13 +7,13 @@
   <style>
      a{
             text-decoration: none;
-            color: white;
+            color: var(--muted);
         }
     body {
       margin: 0;
       padding: 80px 20px;
       background-color: #f8f8f8;
-      font-family: Arial, sans-serif;
+      font-family: "Inter", system-ui, sans-serif;
     }
 
     .cartao {
@@ -93,6 +93,7 @@
 
     .botao {
       display: block;
+      box-sizing: border-box;
       width: 100%;
       padding: 13px;
       margin-bottom: 10px;
@@ -113,7 +114,10 @@
       color: #333;
       border: 1px solid #ccc;
     }
+    a.vermelho { color: white; }
+    a.branco { color: #333; }
   </style>
+    <link rel="stylesheet" href="../styles/global.css">
 </head>
 <body>
 
@@ -136,8 +140,8 @@
       <p class="pequeno">Os pontos são atribuídos após a confirmação.</p>
     </div>
 
-    <button class="botao vermelho"><a href="../pages/dashboard.php">Voltar ao painel</a></button>
-  <a href="../pages/coleta.php"><button class="botao branco">Agendar outra doação</button></a>
+    <a class="botao vermelho" href="../pages/dashboard.php">Voltar ao painel</a>
+  <a class="botao branco" href="../pages/doar-fisica.php">Agendar outra doação</a>
   </div>
 
 </body>

@@ -2,7 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'DM Sans', Arial, sans-serif;
+    font-family: "Inter", system-ui, sans-serif;
 }
 
 .a{
@@ -16,27 +16,25 @@
     gap: 4px;
 
 }
-a:hover{
-    background-color: #e7dede;
-    
-    width: 230px;
-    height: 230px;
-    padding: 3px;
-    border-radius: 10px 10px 10px 10px;
-    transition: 0.2s;
-    
-}
 .link-perfil{
       color: white;
     background-color: #cc0010;
     width: 34px;
     height: 34px;
     font-size: 14px;
-    font-family: Arial, sans-serif;
+    font-family: "Inter", system-ui, sans-serif;
     border-radius: 200px;
     border: none;
     margin-left: 20px;
 }
+nav .button-nav a.link-perfil{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-decoration: none;
+}
+nav .button-nav a.link-perfil:hover,
 .link-perfil:hover{
     color: black;
     background-color: #e7dede;

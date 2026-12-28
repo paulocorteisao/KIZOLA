@@ -286,52 +286,37 @@
 
 <body>
 
-    <!-- Barra de navegação -->
+  <header class="site-header">
+      <input type="checkbox" id="menu" class="sr-only menu-checkbox" aria-label="Abrir ou fechar o menu">
+      <div class="nav-wrap">
+        <a class="brand" href="index.html" aria-label="Página inicial da Kizola">
+          <span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13 2v9h9v2h-9v9h-2v-9H2v-2h9V2h2z"/></svg></span>
+          <span class="brand-copy"><strong>Kizola</strong><small>DOAR · TRANSFORMAR</small></span>
+        </a>
+        <nav class="desktop-nav">
+          <a href="dashboard.html">Painel</a>
+          <a href="donate-money.html">Doar</a>
+          <a href="rewards.html">Recompensas</a>
+          <a href="ranking.html">Classificação</a>
+          <span class="header-points"><svg class="icon icon-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.300 1.1 6.100L12 16.900l-5.400 2.900 1.1-6.100-4.500-4.300 6.100-.8z"/></svg> 1.250 pts</span>
+          <a class="avatar-link" href="profile.html" aria-label="Perfil">A</a>
+          <a class="icon-button" href="index.html" title="Terminar sessão" aria-label="Terminar sessão"><svg class="icon icon-logout" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H5v16h4M15 8l4 4-4 4M19 12H9"/></svg></a>
+        </nav>
+        <label for="menu" class="menu-toggle" aria-hidden="true"><span class="icon-open"><svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></span><span class="icon-close"><svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span></label>
+      </div>
+      <nav class="mobile-nav">
+        <div class="mobile-user"><span class="avatar">A</span><div><strong>Alex Morgan</strong><small>1.250 pontos</small></div></div>
+        <a href="dashboard.html">Painel</a>
+        <a href="donate-money.html">Fazer uma doação</a>
+        <a href="rewards.html">Recompensas</a>
+        <a href="ranking.html">Classificação</a>
+        <a href="profile.html">Perfil</a>
+        <a class="mobile-logout" href="index.html">Terminar sessão</a>
+      </nav>
+    </header>
 
-    <nav>
-
-        <div class="logo">
-
-            <span>
-                <strong class="name">Kizola</strong>
-                <br>
-                <small>DOAR · TRANSFORMAR</small>
-            </span>
-
-        </div>
-
-        <div class="button-nav nav-links">
-
-            <a href="../pages/dashboard.php" class="a">
-                Painel de controlo
-            </a>
-
-            <a href="../pages/doar.php" class="a">
-                Doar
-            </a>
-
-            <a href="../pages/recompensas.php" class="a">
-                Recompensas
-            </a>
-
-            <a href="../pages/lideres.php" class="a">
-                Quadro de líderes
-            </a>
-
-            <a class="link-perfil" href="../pages/perfil.php">G</a>
-
-            <button class="link-logout">↪</button>
-
-        </div>
-
-    </nav>
-
-
-    <!-- Conteúdo principal -->
 
     <div class="container">
-
-        <!-- Cabeçalho -->
 
         <div class="header">
 

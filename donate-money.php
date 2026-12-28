@@ -27,10 +27,10 @@
           <span class="marca-texto"><strong>Kizola</strong><small>DOAR · TRANSFORMAR</small></span>
         </a>
         <nav class="menu-principal">
-          <a href="dashboard.html">Painel</a>
-          <a href="donate-money.html">Doar</a>
-          <a href="rewards.html">Recompensas</a>
-          <a href="ranking.html">Classificação</a>
+          <a href="dashboard.php">Painel</a>
+          <a href="donate-money.php">Doar</a>
+          <a href="rewards.php">Recompensas</a>
+          <a href="ranking.php">Classificação</a>
           <span class="pontos-topo"><svg class="icone icone-estrela" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.300 1.1 6.100L12 16.900l-5.400 2.900 1.1-6.100-4.500-4.300 6.100-.8z"/></svg> 1.250 pts</span>
           <a class="avatar-perfil" href="profile.html" aria-label="Perfil">A</a>
           <a class="botao-icone" href="index.html" title="Terminar sessão" aria-label="Terminar sessão"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H5v16h4M15 8l4 4-4 4M19 12H9"/></svg></a>
@@ -39,19 +39,19 @@
       </div>
       <nav class="menu-telemovel">
         <div class="utilizador-telemovel"><span class="avatar">A</span><div><strong>Alex Morgan</strong><small>1.250 pontos</small></div></div>
-        <a href="dashboard.html">Painel</a>
-        <a href="donate-money.html">Fazer uma doação</a>
-        <a href="rewards.html">Recompensas</a>
-        <a href="ranking.html">Classificação</a>
-        <a href="profile.html">Perfil</a>
-        <a class="sair-telemovel" href="index.html">Terminar sessão</a>
+        <a href="dashboard.php">Painel</a>
+        <a href="donate-money.php">Fazer uma doação</a>
+        <a href="rewards.php">Recompensas</a>
+        <a href="ranking.php">Classificação</a>
+        <a href="profile.php">Perfil</a>
+        <a class="sair-telemovel" href="index.php">Terminar sessão</a>
       </nav>
     </header>
 
     <main class="pagina">
       <form class="fluxo dinheiro">
         <div class="contentor-estreito fluxo-passos">
-          <a class="voltar voltar-inicial" href="dashboard.html"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"/></svg> Voltar</a>
+          <a class="voltar voltar-inicial" href="dashboard.php"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"/></svg> Voltar</a>
           <a class="voltar voltar-passo" href="#valor"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"/></svg> Voltar</a>
           <section class="painel painel-doacao">
             <div class="painel-titulo passo-1"><span class="icone-accao"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M17 6.500C16 5 14.500 4.500 12 4.500c-3 0-5 1.500-5 3.700 0 5 10 2.600 10 7.600 0 2.200-2 3.700-5 3.700-2.500 0-4.200-.8-5-2.500"/></svg></span><div><h1>Fazer uma doação em dinheiro</h1><p>Escolha o valor da doação e ganhe pontos.</p></div></div>

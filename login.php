@@ -50,15 +50,15 @@
       </aside>
       <section class="autenticacao-principal">
         <div class="autenticacao-formulario">
-          <a class="marca" href="index.html" aria-label="Página inicial da Kizola">
+          <a class="marca" href="index.php" aria-label="Página inicial da Kizola">
           <span class="marca-simbolo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13 2v9h9v2h-9v9h-2v-9H2v-2h9V2h2z"/></svg></span>
           <span class="marca-texto"><strong>Kizola</strong><small>DOAR · TRANSFORMAR</small></span>
         </a>
           <div class="autenticacao-titulo">
             <h2>Bem-vindo de volta</h2>
-            <p>É novo na Kizola? <a href="register.html">Registe-se gratuitamente</a></p>
+            <p>É novo na Kizola? <a href="register.php">Registe-se gratuitamente</a></p>
           </div>
-          <form action="dashboard.html" class="formulario">
+          <form action="dashboard.php" class="formulario">
               <label>E-mail<input type="email" autocomplete="email" placeholder="voce@exemplo.com" required></label>
               <label>Palavra-passe<input type="password" autocomplete="current-password" placeholder="Introduza a palavra-passe" required></label>
               <label class="rotulo-caixa"><input type="checkbox"><span>Lembrar-me</span></label>

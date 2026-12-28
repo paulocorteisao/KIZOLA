@@ -24,8 +24,8 @@
           <span class="marca-texto"><strong>Kizola</strong><small>DOAR · TRANSFORMAR</small></span>
         </a>
         <nav class="menu-principal">
-          <a class="botao botao-simples" href="login.html">Iniciar sessão</a>
-          <a class="botao botao-principal botao-pequeno" href="register.html">Criar conta</a>
+          <a class="botao botao-simples" href="login.php">Iniciar sessão</a>
+          <a class="botao botao-principal botao-pequeno" href="register.php">Criar conta</a>
         </nav>
         <label for="menu" class="menu-botao" aria-hidden="true"><span class="icone-abrir"><svg class="icone icone-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></span><span class="icone-fechar"><svg class="icone icone-fechar" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span></label>
       </div>
@@ -43,8 +43,8 @@
             <h1>Contribua hoje.<br>Transformar vidas<br>amanhã.</h1>
             <p>Junte-se à crescente comunidade de doadores de Angola. Doe, ganhe pontos,<br>e seja recompensado por fazer a diferença.</p>
             <div class="destaque-botoes">
-              <a class="botao botao-claro" href="register.html">Comece a doar</a>
-              <a class="botao botao-contorno-claro" href="login.html">Já tenho uma conta</a>
+              <a class="botao botao-claro" href="register.php">Comece a doar</a>
+              <a class="botao botao-contorno-claro" href="login.php">Já tenho uma conta</a>
             </div>
           </div>
           <img class="destaque-imagem" src="./image/inicio.jpg" alt="Mãos a segurar moedas e um papel com a frase Make a change">
@@ -76,7 +76,7 @@
             <span class="sobretitulo">PORQUÊ A KIZOLA</span>
             <h2>Boas acções.<br>Impacto real.</h2>
             <p>Veja como a sua generosidade ajuda comunidades e seja reconhecido por cada gesto.</p>
-            <a class="ligacao" href="register.html">Junte-se à comunidade <span><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
+            <a class="ligacao" href="register.php">Junte-se à comunidade <span><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
           </div>
           <ul class="lista-beneficios">
           <li><span><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.500l5 5L20 6.500"/></svg></span>Impacto transparente das doações</li>
@@ -108,14 +108,14 @@
       <section class="faixa-convite">
         <div class="contentor">
           <div><span class="sobretitulo sobretitulo-claro">A SUA PRÓXIMA BOA ACÇÃO COMEÇA AQUI</span><h2>Faça a bondade contar.</h2></div>
-          <a class="botao botao-claro" href="register.html">Crie a sua conta gratuita <span><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
+          <a class="botao botao-claro" href="register.php">Crie a sua conta gratuita <span><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
         </div>
       </section>
     </main>
 
     <footer class="rodape">
       <div class="rodape-conteudo">
-        <a class="marca" href="index.html" aria-label="Página inicial da Kizola">
+        <a class="marca" href="index.php" aria-label="Página inicial da Kizola">
           <span class="marca-simbolo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13 2v9h9v2h-9v9h-2v-9H2v-2h9V2h2z"/></svg></span>
           <span class="marca-texto"><strong>Kizola</strong><small>DOAR · TRANSFORMAR</small></span>
         </a>

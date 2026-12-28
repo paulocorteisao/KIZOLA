@@ -1,0 +1,62 @@
+.cartao-sucesso {
+  width: min(430px, calc(100% - 40px));
+  margin: 44px auto;
+  padding: 34px;
+  border: 1px solid var(--linha);
+  border-radius: 14px;
+  background: white;
+  text-align: center;
+  box-shadow: 0 10px 30px #00000008;
+}
+
+.icone-sucesso {
+  width: 68px;
+  height: 68px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 17px;
+  color: #16803c;
+  background: #dcfce7;
+  border-radius: 50%;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.cartao-sucesso h1 {
+  font: 800 24px var(--fonte-titulo);
+  margin-bottom: 8px;
+}
+
+.cartao-sucesso > p {
+  color: var(--texto-suave);
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 19px;
+}
+
+.pontos-recebidos {
+  display: grid;
+  gap: 6px;
+  padding: 17px;
+  margin-bottom: 17px;
+  border-radius: 9px;
+  background: var(--vermelho-claro);
+}
+
+.pontos-recebidos small {
+  color: var(--texto-suave);
+  font-size: 11px;
+}
+
+.pontos-recebidos strong {
+  color: var(--vermelho);
+  font: 800 22px var(--fonte-titulo);
+}
+
+.cartao-sucesso .botao + .botao {
+  margin-top: 9px;
+}
+
+.icone-sucesso .icone {
+  stroke-width: 3;
+}

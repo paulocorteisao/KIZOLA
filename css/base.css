@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', Arial, sans-serif;
+  color: #202124;
+  background: #fafafa;
+  --vermelho: #e30613;
+  --vermelho-escuro: #c20511;
+  --vermelho-claro: #fdecea;
+  --texto: #202124;
+  --texto-suave: #6b7280;
+  --linha: #e8e8ea;
+  --fonte-titulo: 'Manrope', 'DM Sans', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+.contentor {
+  width: min(1120px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  display: inline-grid;
+  place-items: center;
+  color: white;
+  background: var(--vermelho);
+  border-radius: 50%;
+  font-weight: 700;
+}
+
+.sobretitulo {
+  color: var(--vermelho);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.ligacao {
+  display: inline-flex;
+  gap: 8px;
+  color: var(--vermelho);
+  font-size: 13px;
+  font-weight: 700;
+  margin-top: 19px;
+}
+
+@media (max-width: 680px) {
+  .contentor {
+    width: min(100% - 32px, 560px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+.oculto {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0 !important;
+  opacity: 0;
+}
+
+:root {
+  --seta: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2'%3E%3Cpath d='M4 12h16M14 6l6 6-6 6'/%3E%3C/svg%3E");
+}

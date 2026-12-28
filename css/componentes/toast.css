@@ -1,0 +1,36 @@
+.mensagem {
+  position: fixed;
+  z-index: 50;
+  right: 20px;
+  bottom: 20px;
+  max-width: min(360px, calc(100% - 40px));
+  padding: 13px 17px;
+  color: white;
+  background: #26282c;
+  border-radius: 8px;
+  box-shadow: 0 6px 22px #0002;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(8px);
+  transition: opacity .2s, transform .2s;
+  font-size: 12px;
+}
+
+.mensagem-alvo {
+  display: none;
+  margin: 0;
+}
+
+.mensagem-alvo:target {
+  display: block;
+  opacity: 1;
+  transform: none;
+  animation: desaparecer .3s 3.2s forwards;
+}
+
+@keyframes desaparecer {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}

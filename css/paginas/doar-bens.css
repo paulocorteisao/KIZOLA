@@ -1,0 +1,167 @@
+.opcoes-entrega {
+  display: grid;
+  gap: 9px;
+  margin-top: 10px;
+}
+
+.opcao-tipo input {
+  accent-color: var(--vermelho);
+}
+
+.resumo-agendamento {
+  display: grid;
+  gap: 6px;
+  padding: 13px;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  background: #f6f6f7;
+  text-align: left;
+  font-size: 12px;
+}
+
+.resumo-agendamento span {
+  color: var(--texto-suave);
+  overflow-wrap: anywhere;
+}
+
+.grelha-tipos {
+  display: grid;
+  gap: 9px;
+  margin-top: 10px;
+}
+
+.opcao-tipo {
+  display: grid;
+  grid-template-columns: 20px 34px 1fr auto;
+  align-items: center;
+  gap: 9px;
+  min-height: 60px;
+  padding: 10px 13px;
+  border: 1px solid var(--linha);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.opcao-tipo > span {
+  color: var(--vermelho);
+  font-size: 21px;
+  text-align: center;
+}
+
+.opcao-tipo strong {
+  font-size: 12px;
+}
+
+.opcao-tipo small {
+  color: var(--texto-suave);
+  font-size: 10px;
+}
+
+.painel-doacao textarea {
+  width: 100%;
+  min-height: 43px;
+  padding: 10px 12px;
+  border: 1px solid #dedfe2;
+  border-radius: 7px;
+  color: var(--texto);
+  background: white;
+  outline: none;
+}
+
+.painel-doacao textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.duas-colunas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.duas-colunas label {
+  color: #353941;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.duas-colunas input,
+.duas-colunas select {
+  display: block;
+  margin-top: 7px;
+}
+
+@media (max-width: 680px) {
+  .opcao-tipo {
+    grid-template-columns: 18px 27px 1fr;
+  }
+
+  .opcao-tipo small {
+    grid-column: 3;
+  }
+
+  .duas-colunas {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+}
+
+.opcao-tipo:has(input:checked) {
+  border-color: var(--vermelho);
+  background: #fff9f9;
+}
+
+.passo-corpo .campo {
+  display: block;
+  color: #353941;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.campo textarea,
+.campo input {
+  display: block;
+  margin-top: 8px;
+}
+
+.bens:has(#tipo-roupa:checked) .para-roupa {
+  display: block;
+}
+
+.bens:has(#tipo-alimentos:checked) .para-alimentos {
+  display: block;
+}
+
+.bens:has(#tipo-outros:checked) .para-outros {
+  display: block;
+}
+
+.bens:has(#tipo-roupa:checked) .nota-linha.para-roupa {
+  display: flex;
+}
+
+.bens:has(#tipo-alimentos:checked) .nota-linha.para-alimentos {
+  display: flex;
+}
+
+.bens:has(#tipo-outros:checked) .nota-linha.para-outros {
+  display: flex;
+}
+
+.bens:has(#entrega:checked) p.para-entrega,
+.bens:has(#domicilio:checked) p.para-domicilio,
+.bens:has(#domicilio:checked) .campo.para-domicilio {
+  display: block;
+}
+
+.bens:has(#entrega:checked) .nota-linha.para-entrega {
+  display: flex;
+}
+
+.bens:has(#descricao:invalid) .continuar,
+.bens:has(#data:invalid) .confirmar,
+.bens:has(#hora:invalid) .confirmar,
+.bens:has(#domicilio:checked):has(#morada:invalid) .confirmar {
+  opacity: .45;
+  pointer-events: none;
+}

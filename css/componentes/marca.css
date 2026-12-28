@@ -1,0 +1,40 @@
+.marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.marca-simbolo {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  color: white;
+  background: var(--vermelho);
+  border-radius: 8px;
+}
+
+.marca-simbolo svg {
+  width: 22px;
+  height: 22px;
+}
+
+.marca-texto {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+}
+
+.marca-texto strong {
+  font: 800 20px var(--fonte-titulo);
+  letter-spacing: -.7px;
+}
+
+.marca-texto small {
+  color: var(--vermelho);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-top: 4px;
+}

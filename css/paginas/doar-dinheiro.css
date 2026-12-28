@@ -1,0 +1,93 @@
+.grelha-valores {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 11px;
+}
+
+.opcao-valor {
+  min-height: 72px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 12px 15px;
+  border: 1px solid var(--linha);
+  border-radius: 9px;
+  background: white;
+  text-align: left;
+}
+
+.opcao-valor:hover {
+  border-color: var(--vermelho);
+  background: #fff9f9;
+}
+
+.opcao-valor strong {
+  font: 700 18px var(--fonte-titulo);
+}
+
+.opcao-valor small {
+  margin-top: 4px;
+  color: var(--texto-suave);
+  font-size: 10px;
+}
+
+.opcao-outro-valor {
+  width: 100%;
+  min-height: 52px;
+  margin-top: 10px;
+}
+
+.opcao-outro-valor strong {
+  font-size: 13px;
+}
+
+.campo-valor {
+  margin-top: 10px;
+}
+
+.campo-valor {
+  color: #353941;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.campo-valor input {
+  display: block;
+  margin-top: 7px;
+}
+
+.opcao-valor {
+  cursor: pointer;
+}
+
+.opcao-valor:has(input:checked) {
+  border-color: var(--vermelho);
+  background: #fff9f9;
+}
+
+.opcao-valor:has(input:focus-visible) {
+  outline: 2px solid var(--vermelho);
+}
+
+.campo-valor {
+  display: none;
+}
+
+.dinheiro:has(#outro-valor:checked) .campo-valor {
+  display: block;
+}
+
+.dinheiro:has(#valor-20:checked) .para-20,
+.dinheiro:has(#valor-50:checked) .para-50,
+.dinheiro:has(#valor-100:checked) .para-100,
+.dinheiro:has(#valor-200:checked) .para-200,
+.dinheiro:has(#outro-valor:checked) .para-outro-valor {
+  display: block;
+}
+
+.dinheiro:has(#outro-valor:checked):has(#valor-escolhido:invalid) .continuar {
+  opacity: .45;
+  pointer-events: none;
+}

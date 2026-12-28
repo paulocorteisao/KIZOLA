@@ -1,0 +1,77 @@
+.botao {
+  min-height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 0 18px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: background .16s, color .16s, border-color .16s, transform .16s;
+}
+
+.botao:hover {
+  transform: translateY(-1px);
+}
+
+.botao-principal {
+  background: var(--vermelho);
+  color: white;
+}
+
+.botao-principal:hover {
+  background: var(--vermelho-escuro);
+}
+
+.botao-simples {
+  color: #40444c;
+}
+
+.botao-simples:hover {
+  background: #f4f4f5;
+}
+
+.botao-pequeno {
+  min-height: 38px;
+  padding-inline: 15px;
+}
+
+.botao-claro {
+  background: white;
+  color: var(--vermelho);
+}
+
+.botao-claro:hover {
+  background: #fff4f4;
+}
+
+.botao-contorno {
+  background: white;
+  border-color: #dedfe2;
+  color: #343840;
+}
+
+.botao-contorno:hover {
+  background: #f8f8f9;
+  border-color: #c9cbd0;
+}
+
+.botao-contorno-claro {
+  color: white;
+  border-color: #ffffff70;
+  background: transparent;
+}
+
+.botao-contorno-claro:hover {
+  background: #ffffff18;
+}
+
+.botao-largo {
+  width: 100%;
+}
+
+label.botao {
+  cursor: pointer;
+}

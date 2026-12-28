@@ -1,0 +1,215 @@
+.painel-definicoes input {
+  width: 100%;
+  min-height: 43px;
+  padding: 10px 12px;
+  border: 1px solid #dedfe2;
+  border-radius: 7px;
+  color: var(--texto);
+  background: white;
+  outline: none;
+}
+
+.perfil-cartao {
+  margin-bottom: 19px;
+}
+
+.perfil-capa {
+  height: 95px;
+  background-color: var(--vermelho);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cpath d='M21 2v15h15v2H21v15h-2V19H4v-2h15V2h2z' fill='white' fill-opacity='.12'/%3E%3C/svg%3E");
+}
+
+.perfil-corpo {
+  padding: 0 21px 18px;
+}
+
+.perfil-pessoa {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  margin-top: -28px;
+}
+
+.perfil-avatar {
+  width: 65px;
+  height: 65px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 65px;
+  color: white;
+  background: var(--vermelho);
+  border: 4px solid white;
+  border-radius: 13px;
+  font: 800 25px var(--fonte-titulo);
+}
+
+.perfil-pessoa > div {
+  flex: 1;
+  padding-bottom: 3px;
+}
+
+.perfil-pessoa h1 {
+  font: 700 17px var(--fonte-titulo);
+  margin: 0 0 3px;
+}
+
+.perfil-pessoa p {
+  color: var(--texto-suave);
+  font-size: 11px;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.perfil-pessoa .nivel {
+  margin-bottom: 5px;
+}
+
+.perfil-dados {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 18px;
+  padding-top: 15px;
+  border-top: 1px solid var(--linha);
+}
+
+.perfil-dados > div {
+  text-align: center;
+}
+
+.perfil-dados strong,
+.perfil-dados small {
+  display: block;
+}
+
+.perfil-dados strong {
+  color: var(--vermelho);
+  font: 700 17px var(--fonte-titulo);
+}
+
+.perfil-dados small {
+  color: var(--texto-suave);
+  font-size: 9px;
+  margin-top: 3px;
+}
+
+.lista-separadores {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 4px;
+  margin-bottom: 14px;
+  border: 1px solid var(--linha);
+  border-radius: 9px;
+  background: white;
+}
+
+.lista-separadores button {
+  min-height: 36px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--texto-suave);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.painel-definicoes .painel-titulo {
+  justify-content: space-between;
+}
+
+.dados-conta {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 13px;
+  padding: 20px;
+  font-size: 12px;
+}
+
+.dados-conta span {
+  color: var(--texto-suave);
+}
+
+.painel-definicoes .formulario {
+  padding: 18px 21px 21px;
+}
+
+@media (max-width: 680px) {
+  .perfil-pessoa {
+    flex-wrap: wrap;
+  }
+
+  .perfil-pessoa .nivel {
+    margin-left: 77px;
+    margin-top: -8px;
+  }
+
+  .perfil-dados strong {
+    font-size: 13px;
+  }
+
+  .perfil-dados small {
+    font-size: 8px;
+  }
+
+  .dados-conta {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+
+  .dados-conta strong + span {
+    margin-top: 11px;
+  }
+}
+
+.lista-separadores label {
+  cursor: pointer;
+}
+
+.lista-separadores label {
+  min-height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 6px;
+  color: var(--texto-suave);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.separador-historico,
+.separador-definicoes.painel {
+  display: none;
+}
+
+#ver-historico:checked ~ .separador-historico,
+#ver-definicoes:checked ~ .separador-definicoes.painel {
+  display: block;
+}
+
+#ver-historico:checked ~ .lista-separadores label[for="ver-historico"],
+#ver-definicoes:checked ~ .lista-separadores label[for="ver-definicoes"] {
+  color: var(--texto);
+  background: #f0f0f1;
+}
+
+#ver-historico:focus-visible ~ .lista-separadores label[for="ver-historico"],
+#ver-definicoes:focus-visible ~ .lista-separadores label[for="ver-definicoes"] {
+  outline: 2px solid var(--vermelho);
+}
+
+.formulario-edicao,
+.ao-editar,
+#editar:checked ~ .dados-conta,
+#editar:checked ~ .painel-titulo .ao-ver {
+  display: none;
+}
+
+#editar:checked ~ .formulario-edicao {
+  display: grid;
+}
+
+#editar:checked ~ .painel-titulo .ao-editar {
+  display: inline;
+}
+
+#editar:focus-visible ~ .painel-titulo label {
+  outline: 2px solid var(--vermelho);
+}

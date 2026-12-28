@@ -1,0 +1,215 @@
+.classificacao-titulo {
+  padding: 15px 0 21px;
+  text-align: center;
+}
+
+.bloco-trofeu {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 12px;
+  color: white;
+  background: var(--vermelho);
+  border-radius: 12px;
+  font-size: 25px;
+}
+
+.classificacao-titulo h1 {
+  font: 800 27px var(--fonte-titulo);
+  margin: 6px 0;
+}
+
+.classificacao-titulo p {
+  color: var(--texto-suave);
+  font-size: 12px;
+}
+
+.resumo-posicao {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 19px;
+  margin-bottom: 21px;
+  color: white;
+  background: var(--vermelho);
+  border-radius: 10px;
+}
+
+.resumo-posicao > div:last-child {
+  text-align: right;
+}
+
+.resumo-posicao small,
+.resumo-posicao strong {
+  display: block;
+}
+
+.resumo-posicao small {
+  color: #ffffffc9;
+  font-size: 10px;
+}
+
+.resumo-posicao strong {
+  margin-top: 3px;
+  font: 800 22px var(--fonte-titulo);
+}
+
+.podio {
+  min-height: 240px;
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  padding: 10px 14px 0;
+  margin-bottom: 22px;
+}
+
+.podio-pessoa {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+}
+
+.podio-legenda {
+  min-height: 91px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 3px;
+  padding-bottom: 9px;
+}
+
+.podio-avatar {
+  width: 37px;
+  height: 37px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 3px;
+  color: white;
+  background: #878b93;
+  border-radius: 50%;
+  font-weight: 700;
+}
+
+.lugar-1 .podio-avatar {
+  width: 43px;
+  height: 43px;
+  background: #eab308;
+  box-shadow: 0 0 0 4px #fef3c7;
+}
+
+.lugar-3 .podio-avatar {
+  background: #ed8c46;
+}
+
+.podio-legenda strong {
+  max-width: 100%;
+  overflow: hidden;
+  font-size: 10px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.podio-legenda small {
+  color: var(--texto-suave);
+  font-size: 9px;
+}
+
+.podio-bloco {
+  height: 85px;
+  display: grid;
+  place-items: center;
+  color: white;
+  background: #92959c;
+  border-radius: 8px 8px 0 0;
+  font-size: 23px;
+}
+
+.lugar-1 .podio-bloco {
+  height: 125px;
+  background: #eab308;
+}
+
+.lugar-3 .podio-bloco {
+  height: 60px;
+  background: #ed8c46;
+}
+
+.classificacao-painel .painel-titulo {
+  border-bottom: 0;
+  padding-bottom: 13px;
+}
+
+.classificacao-lista {
+  padding: 0 17px 5px;
+}
+
+.classificacao-linha {
+  min-height: 58px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 8px;
+  border-top: 1px solid #f0f0f1;
+}
+
+.classificacao-linha.utilizador-actual {
+  background: #fff5f5;
+}
+
+.posicao-numero {
+  width: 27px;
+  text-align: center;
+  font-size: 12px;
+}
+
+.avatar.suave {
+  width: 32px;
+  height: 32px;
+  color: #535861;
+  background: #eeeff1;
+  font-size: 12px;
+}
+
+.lider-nome {
+  flex: 1;
+  min-width: 0;
+}
+
+.lider-nome strong,
+.lider-nome small {
+  display: block;
+}
+
+.lider-nome strong {
+  font-size: 11px;
+}
+
+.lider-nome small {
+  color: var(--texto-suave);
+  font-size: 9px;
+  margin-top: 3px;
+}
+
+.lider-pontos {
+  color: var(--vermelho);
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.posicao-numero .icone {
+  width: 20px;
+  height: 20px;
+}
+
+.medalha-ouro {
+  color: #ca8a04;
+}
+
+.medalha-prata {
+  color: #878b93;
+}
+
+.medalha-bronze {
+  color: #c2702f;
+}

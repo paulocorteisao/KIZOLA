@@ -1,0 +1,59 @@
+fieldset {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  margin: 0;
+}
+
+legend,
+.formulario > label {
+  display: block;
+  margin-bottom: 10px;
+  color: #353941;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.nota-formulario {
+  color: var(--texto-suave);
+  font-size: 11px;
+  text-align: center;
+  margin: 0;
+}
+
+.formulario input {
+  width: 100%;
+  min-height: 43px;
+  padding: 10px 12px;
+  border: 1px solid #dedfe2;
+  border-radius: 7px;
+  color: var(--texto);
+  background: white;
+  outline: none;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--vermelho);
+  box-shadow: 0 0 0 3px #e3061314;
+}
+
+.formulario {
+  display: grid;
+  gap: 15px;
+}
+
+.formulario > label {
+  margin: 0;
+}
+
+.formulario input {
+  display: block;
+  margin-top: 7px;
+  font-size: 12px;
+}
+
+.nota-formulario {
+  margin-top: 16px;
+}

@@ -1,0 +1,165 @@
+.voltar {
+  padding: 8px 0;
+  margin-bottom: 11px;
+  border: 0;
+  background: transparent;
+  color: #5b6068;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.voltar:hover {
+  color: var(--vermelho);
+}
+
+.painel-doacao {
+  padding-bottom: 22px;
+}
+
+.painel-doacao > form {
+  display: grid;
+  gap: 18px;
+  padding: 20px 22px 0;
+}
+
+.painel-doacao form > label {
+  display: block;
+  margin-bottom: 10px;
+  color: #353941;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.nota-linha {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 14px;
+  border-radius: 8px;
+  background: #f7f7f8;
+}
+
+.nota-linha span {
+  color: var(--texto-suave);
+  font-size: 11px;
+}
+
+.nota-linha strong {
+  font-size: 12px;
+}
+
+.opcoes-pagamento {
+  display: grid;
+  gap: 9px;
+  margin-top: 10px;
+}
+
+.opcao-pagamento {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 52px;
+  padding: 10px 13px;
+  border: 1px solid var(--linha);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.opcao-pagamento input {
+  accent-color: var(--vermelho);
+}
+
+.opcao-pagamento > span {
+  width: 25px;
+  color: var(--vermelho);
+  font-size: 18px;
+  text-align: center;
+}
+
+.opcao-pagamento strong {
+  font-size: 12px;
+}
+
+.nota-demo {
+  color: var(--texto-suave);
+  font-size: 11px;
+  text-align: center;
+  margin: 0;
+}
+
+.painel-doacao input,
+.painel-doacao select {
+  width: 100%;
+  min-height: 43px;
+  padding: 10px 12px;
+  border: 1px solid #dedfe2;
+  border-radius: 7px;
+  color: var(--texto);
+  background: white;
+  outline: none;
+}
+
+a.voltar {
+  display: inline-block;
+}
+
+.opcao-pagamento:has(input:checked) {
+  border-color: var(--vermelho);
+  background: #fff9f9;
+}
+
+.painel-doacao input[type="radio"] {
+  width: 16px;
+  min-height: 0;
+  padding: 0;
+  margin: 0;
+  box-shadow: none;
+}
+
+.passo-corpo {
+  display: grid;
+  gap: 18px;
+  padding: 20px 22px 0;
+  scroll-margin-top: 160px;
+}
+
+.passo-2,
+.fluxo .voltar-passo,
+.fluxo > .cartao-sucesso {
+  display: none;
+}
+
+.fluxo:has(.passo-2:target) .passo-1,
+.fluxo:has(.passo-2:target) .voltar-inicial {
+  display: none;
+}
+
+.fluxo:has(.passo-2:target) .painel-titulo.passo-2 {
+  display: flex;
+}
+
+.fluxo:has(.passo-2:target) .passo-corpo.passo-2 {
+  display: grid;
+}
+
+.fluxo:has(.passo-2:target) .voltar-passo {
+  display: inline-block;
+}
+
+.fluxo:has(> .cartao-sucesso:target) .fluxo-passos {
+  display: none;
+}
+
+.fluxo > .cartao-sucesso:target {
+  display: block;
+}
+
+.continuar:focus-visible,
+.confirmar:focus-visible {
+  outline: 2px solid var(--texto);
+}
+
+[class*="para-"] {
+  display: none;
+}

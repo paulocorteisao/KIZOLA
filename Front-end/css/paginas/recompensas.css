@@ -1,0 +1,268 @@
+.titulo-recompensas {
+  margin-bottom: 18px;
+}
+
+.saldo-pontos {
+  display: grid;
+  gap: 4px;
+  min-width: 145px;
+  padding: 13px 16px;
+  color: white;
+  background: var(--vermelho);
+  border-radius: 10px;
+}
+
+.saldo-pontos small {
+  color: #ffffffc9;
+  font-size: 10px;
+}
+
+.saldo-pontos strong {
+  font: 800 21px var(--fonte-titulo);
+}
+
+.grelha-recompensas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.recompensa {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--linha);
+  border-radius: 10px;
+  background: white;
+}
+
+.recompensa-imagem {
+  position: relative;
+  height: 155px;
+  background: #eee;
+}
+
+.recompensa-imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.recompensa-imagem > span {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 5px 9px;
+  color: white;
+  background: var(--vermelho);
+  border-radius: 99px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.recompensa-conteudo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+}
+
+.recompensa-conteudo > small {
+  color: var(--texto-suave);
+  font-size: 10px;
+}
+
+.recompensa-conteudo h2 {
+  font: 700 15px var(--fonte-titulo);
+  margin: 5px 0;
+}
+
+.recompensa-conteudo p {
+  min-height: 32px;
+  color: var(--texto-suave);
+  font-size: 11px;
+  margin: 0;
+}
+
+.recompensa-rodape {
+  min-height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid #eee;
+}
+
+.recompensa-rodape strong {
+  font-size: 11px;
+}
+
+.recompensa-rodape small {
+  color: var(--texto-suave);
+  font-size: 9px;
+  text-align: right;
+}
+
+.recompensa-conteudo > .botao {
+  min-height: 35px;
+  margin-top: 4px;
+  font-size: 11px;
+}
+
+.faixa-informacao {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 17px;
+  margin-top: 23px;
+  border: 1px solid #f3c8ca;
+  border-radius: 9px;
+  color: #4b3031;
+  background: #fff1f1;
+}
+
+.faixa-informacao > span {
+  font-size: 21px;
+}
+
+.faixa-informacao strong {
+  font-size: 12px;
+}
+
+.faixa-informacao p {
+  color: #795b5d;
+  font-size: 11px;
+  line-height: 1.5;
+  margin: 5px 0 0;
+}
+
+.janela-confirmacao {
+  position: fixed;
+  z-index: 32;
+  top: 50%;
+  left: 50%;
+  width: min(400px, calc(100% - 36px));
+  padding: 26px;
+  border: 1px solid var(--linha);
+  border-radius: 13px;
+  background: white;
+  box-shadow: 0 18px 55px #0003;
+  transform: translate(-50%, -50%);
+}
+
+.janela-confirmacao h2 {
+  font: 700 19px var(--fonte-titulo);
+  margin: 14px 0 7px;
+}
+
+.janela-confirmacao p {
+  color: var(--texto-suave);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.janela-fechar {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  border: 0;
+  background: transparent;
+  color: var(--texto-suave);
+  font-size: 23px;
+}
+
+.janela-botoes {
+  display: flex;
+  gap: 9px;
+  justify-content: flex-end;
+}
+
+.janela-fundo {
+  position: fixed;
+  z-index: 30;
+  inset: 0;
+  background: #16161670;
+}
+
+@media (max-width: 850px) {
+  .grelha-recompensas {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 680px) {
+  .grelha-recompensas {
+    grid-template-columns: 1fr;
+  }
+
+  .recompensa-imagem {
+    height: 190px;
+  }
+
+  .titulo-recompensas {
+    align-items: stretch;
+  }
+
+  .saldo-pontos {
+    width: 100%;
+  }
+
+  .janela-confirmacao {
+    padding: 22px;
+  }
+
+  .janela-botoes .botao {
+    flex: 1;
+    padding-inline: 9px;
+    font-size: 11px;
+  }
+}
+
+.lista-filtros label {
+  cursor: pointer;
+}
+
+.lista-filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.lista-filtros label {
+  padding: 8px 14px;
+  border: 1px solid var(--linha);
+  border-radius: 99px;
+  background: white;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.lista-filtros input:checked + label {
+  color: white;
+  background: var(--vermelho);
+  border-color: var(--vermelho);
+}
+
+.lista-filtros input:focus-visible + label {
+  outline: 2px solid var(--texto);
+}
+
+.pagina-recompensas:has(#filtro-nike:checked) .recompensa:not(.nike),
+.pagina-recompensas:has(#filtro-mcdonalds:checked) .recompensa:not(.mcdonalds),
+.pagina-recompensas:has(#filtro-zara:checked) .recompensa:not(.zara),
+.pagina-recompensas:has(#filtro-spotify:checked) .recompensa:not(.spotify),
+.pagina-recompensas:has(#filtro-cinemark:checked) .recompensa:not(.cinemark),
+.pagina-recompensas:has(#filtro-adidas:checked) .recompensa:not(.adidas) {
+  display: none;
+}
+
+.janela {
+  display: none;
+}
+
+.janela:target {
+  display: block;
+}

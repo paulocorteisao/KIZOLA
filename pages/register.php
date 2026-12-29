@@ -1,40 +1,25 @@
-<!doctype html>
-<html lang="pt">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Doe, faça a diferença e ganhe recompensas com a Kizola.">
-    <meta name="theme-color" content="#e30613">
-    <title>Criar conta — Kizola</title>
-    <link rel="stylesheet" href="./css/base.css">
-    <link rel="stylesheet" href="./css/componentes/icones.css">
-    <link rel="stylesheet" href="./css/componentes/marca.css">
-    <link rel="stylesheet" href="./css/componentes/botoes.css">
-    <link rel="stylesheet" href="./css/componentes/nav.css">
-    <link rel="stylesheet" href="./css/componentes/footer.css">
-    <link rel="stylesheet" href="./css/componentes/formularios.css">
-    <link rel="stylesheet" href="./css/paginas/autenticacao.css">
-  </head>
-  <body>
-    <header class="cabecalho">
-      <input type="checkbox" id="menu" class="oculto menu-caixa" aria-label="Abrir ou fechar o menu">
-      <div class="navegacao">
-        <a class="marca" href="index.php" aria-label="Página inicial da Kizola">
-          <span class="marca-simbolo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13 2v9h9v2h-9v9h-2v-9H2v-2h9V2h2z"/></svg></span>
-          <span class="marca-texto"><strong>Kizola</strong><small>DOAR · TRANSFORMAR</small></span>
-        </a>
-        <nav class="menu-principal">
-          <a class="botao botao-simples" href="login.php">Iniciar sessão</a>
-          <a class="botao botao-principal botao-pequeno" href="register.php">Criar conta</a>
-        </nav>
-        <label for="menu" class="menu-botao" aria-hidden="true"><span class="icone-abrir"><svg class="icone icone-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></span><span class="icone-fechar"><svg class="icone icone-fechar" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span></label>
-      </div>
-      <nav class="menu-telemovel">
-        <a href="login.php">Iniciar sessão</a>
-        <a href="register.php">Criar conta</a>
-      </nav>
-    </header>
+<?php
+// Demonstração: ao enviar o formulário, segue para o painel.
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    header('Location: dashboard.php');
+    exit;
+}
 
+$titulo = 'Criar conta — Kizola';
+$autenticado = false;
+$estilos = [
+    'base',
+    'componentes/icones',
+    'componentes/marca',
+    'componentes/botoes',
+    'componentes/nav',
+    'componentes/footer',
+    'componentes/formularios',
+    'paginas/autenticacao',
+];
+
+require __DIR__ . '/../partes/header.php';
+?>
     <main class="autenticacao">
       <aside class="autenticacao-lateral">
         <a class="marca marca-clara" href="index.php" aria-label="Página inicial da Kizola">
@@ -58,7 +43,7 @@
             <h2>Crie a sua conta gratuita</h2>
             <p>Já tem uma conta? <a href="login.php">Iniciar sessão</a></p>
           </div>
-          <form action="dashboard.php" class="formulario">
+          <form action="register.php" method="post" class="formulario">
               <label>Nome completo<input autocomplete="name" placeholder="Alex Morgan" required></label>
               <label>E-mail<input type="email" autocomplete="email" placeholder="voce@exemplo.com" required></label>
               <label>Palavra-passe<input type="password" autocomplete="new-password" placeholder="Pelo menos 6 caracteres" minlength="6" required></label>
@@ -73,16 +58,4 @@
         </div>
       </section>
     </main>
-
-    <footer class="rodape">
-      <div class="rodape-conteudo">
-        <a class="marca" href="index.html" aria-label="Página inicial da Kizola">
-          <span class="marca-simbolo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13 2v9h9v2h-9v9h-2v-9H2v-2h9V2h2z"/></svg></span>
-          <span class="marca-texto"><strong>Kizola</strong><small>DOAR · TRANSFORMAR</small></span>
-        </a>
-        <p>Doar é uma forma simples de mudar vidas.</p>
-        <span>© 2026 Kizola. Feito com carinho.</span>
-      </div>
-    </footer>
-  </body>
-</html>
+<?php require __DIR__ . '/../partes/footer.php'; ?>

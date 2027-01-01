@@ -1,7 +1,7 @@
 <?php
 // Demonstração: ao enviar o formulário, segue para o painel.
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    header('Location: dashboard.php');
+    header('Location: processar_login.php');
     exit;
 }
 
@@ -43,9 +43,9 @@ require __DIR__ . '/../partes/header.php';
             <h2>Bem-vindo de volta</h2>
             <p>É novo na Kizola? <a href="register.php">Registe-se gratuitamente</a></p>
           </div>
-          <form action="login.php" method="post" class="formulario">
-              <label>E-mail<input type="email" autocomplete="email" placeholder="voce@exemplo.com" required></label>
-              <label>Palavra-passe<input type="password" autocomplete="current-password" placeholder="Introduza a palavra-passe" required></label>
+          <form action="../../Back-end/config/processar_login.php" method="post" class="formulario">
+              <label>E-mail<input type="email"  name ="email" placeholder="voce@exemplo.com" required></label>
+              <label>Palavra-passe<input type="password"  name ="senha"  placeholder="Introduza a palavra-passe" required></label>
               <label class="rotulo-caixa"><input type="checkbox"><span>Lembrar-me</span></label>
               <button class="botao botao-principal botao-largo" type="submit">Iniciar sessão</button>
           </form>

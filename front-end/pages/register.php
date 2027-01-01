@@ -43,11 +43,11 @@ require __DIR__ . '/../partes/header.php';
             <h2>Crie a sua conta gratuita</h2>
             <p>Já tem uma conta? <a href="login.php">Iniciar sessão</a></p>
           </div>
-          <form action="register.php" method="post" class="formulario">
-              <label>Nome completo<input autocomplete="name" placeholder="Alex Morgan" required></label>
-              <label>E-mail<input type="email" autocomplete="email" placeholder="voce@exemplo.com" required></label>
-              <label>Palavra-passe<input type="password" autocomplete="new-password" placeholder="Pelo menos 6 caracteres" minlength="6" required></label>
-              <label>Confirmar palavra-passe<input type="password" autocomplete="new-password" placeholder="Introduza novamente a palavra-passe" minlength="6" required></label>
+          <form action="../../Back-end/config/processar_cadastro.php" method="post" class="formulario">
+              <label>Nome completo<input   name ="nome" placeholder="Alex Morgan" required></label>
+              <label>E-mail<input type="email"   name ="email" placeholder="voce@exemplo.com" required></label>
+              <label>Palavra-passe<input type="password"  name ="senha" placeholder="Pelo menos 6 caracteres" minlength="6" required></label>
+              <label>Confirmar palavra-passe<input type="password"  name ="senha" placeholder="Introduza novamente a palavra-passe" minlength="6" required></label>
               <label class="rotulo-caixa"><input type="checkbox" required><span>Aceito os <a href="index.php">Termos de Utilização</a> e a Política de Privacidade.</span></label>
               <button class="botao botao-principal botao-largo" type="submit">Criar conta</button>
           </form>

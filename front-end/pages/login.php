@@ -1,9 +1,5 @@
 <?php
-// Demonstração: ao enviar o formulário, segue para o painel.
-if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    header('Location: processar_login.php');
-    exit;
-}
+
 
 $titulo = 'Iniciar sessão — Kizola';
 $autenticado = false;
